@@ -1,0 +1,11 @@
+logging:
+  level: INFO
+  format: "[%(asctime)s] %(levelname)s [%(developer)s]: %(message)s"
+  log_to_file: true
+  file_name: "dataset_lineage.log"
+
+defaults:
+  reason: "No reason provided."
+
+developer:
+  name: "Shirley Claire"
